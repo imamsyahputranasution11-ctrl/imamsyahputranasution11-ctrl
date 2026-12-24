@@ -1,16 +1,33 @@
-## Hi there 👋
+# Imam Syahputra Nasution
 
-<!--
-**imamsyahputranasution11-ctrl/imamsyahputranasution11-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electrical Engineering · Universitas Malikussaleh
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Electrical engineering, with a focus on embedded systems, IoT, industrial automation, and machine learning at the edge.
+
+## Skills
+
+| Area | Focus |
+|------|-------|
+| Hardware | Embedded Systems, PCB Design |
+| Connectivity | IoT, Edge Computing |
+| Automation | Industrial Automation, PLC Programming |
+| Intelligence | Machine Learning, Artificial Intelligence |
+
+## Tech Stack
+
+C++ · Python · ESP32 · Arduino IDE
+
+## Featured Projects
+
+**[ESP32 IR RGB Controller](https://github.com/imamsyahputranasution11-ctrl/ESP32-IR-RGB-Controller)**  
+RGB LED control with an ESP32 and an infrared remote.
+
+## Statistics
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imamsyahputranasution11-ctrl&layout=compact&hide_border=true)
+
+## Contact
+
+[GitHub](https://github.com/imamsyahputranasution11-ctrl)
