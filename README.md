@@ -10,21 +10,21 @@
 </p>
 
 <p align="center">
-  <a href="#featured-projects">Projects</a> &nbsp;|&nbsp; <a href="#technical-skills">Skills</a> &nbsp;|&nbsp; <a href="#contact">Contact</a>
+  <a href="#featured-projects">Projects</a> &nbsp;|&nbsp; <a href="#technical-skills">Skills</a> &nbsp;|&nbsp; <a href="#github-activity">Activity</a> &nbsp;|&nbsp; <a href="#contact">Contact</a>
 </p>
 
 ---
 
-## About me
+## About Me
 
-I study electrical engineering with a focus on systems where circuits, firmware and software meet. My interests:
+I study electrical engineering with a focus on systems where circuits, firmware, and software meet. My main interests:
 
 - **Embedded systems and microcontrollers:** hardware and firmware on ESP32 and ATmega328P.
-- **IoT and industrial automation:** sensing, monitoring, PLC logic and process simulation.
+- **IoT and industrial automation:** sensing, monitoring, PLC logic, and process simulation.
 - **Machine learning:** classification models that run close to the sensors.
 - **Circuit and PCB design:** from schematic and simulation to board layout.
 
-## Technical skills
+## Technical Skills
 
 | Area | Tools and technologies |
 |:--|:--|
@@ -35,11 +35,27 @@ I study electrical engineering with a focus on systems where circuits, firmware 
 | Electronics and PCB | Proteus, KiCad, EasyEDA, Autodesk Fusion Electronics |
 | Development | VS Code, Git, GitHub, MATLAB |
 
-## Featured projects
+## Featured Projects
 
-### Automatic irrigation system using machine learning
+### ESP32 IR RGB Controller
 
-An irrigation controller that reads field conditions with an ESP32 and classifies them with a Random Forest model on a set-top box (STB) used as the edge computer.
+Infrared remote control of an RGB LED with red, green, blue, off, and an automatic color cycle mode.
+
+`ESP32` `C++` `IRremote`  
+[View repository](https://github.com/imamsyahputranasution11-ctrl/ESP32-IR-RGB-Controller)
+
+### ATmega328P Microcontroller Projects
+
+Circuit design and simulation in Proteus 8 Professional, starting with an ATmega328P minimum system as the foundation for LED control and future firmware projects.
+
+`ATmega328P` `AVR` `Proteus`  
+[View repository](https://github.com/imamsyahputranasution11-ctrl/proteus-microcontroller-project)
+
+## Upcoming / In Progress
+
+### Automatic Irrigation System Using Machine Learning
+
+An irrigation controller that reads field conditions with an ESP32 and classifies them with a Random Forest model running on a set-top box (STB) edge device.
 
 ```mermaid
 flowchart LR
@@ -49,38 +65,21 @@ flowchart LR
     C --> P["Water pump"]
 ```
 
-`ESP32` `Edge computing` `Python` `Random Forest`  
-Repository: _not yet published_
+`ESP32` `Edge computing` `Python` `Random Forest`
 
-### ESP32 IR RGB controller
+### Industrial Automation
 
-Infrared remote control of an RGB LED: red, green, blue, off, and an automatic colour cycle.
+PLC programming, Factory I/O process simulation, and Python-based industrial monitoring.
 
-`ESP32` `C++` `IRremote`  
-[View repository](https://github.com/imamsyahputranasution11-ctrl/ESP32-IR-RGB-Controller)
+`PLC` `CX-Programmer` `Factory I/O` `Python`
 
-### ATmega328P microcontroller projects
+### PCB Design
 
-Circuit design and simulation in Proteus 8 Professional, starting with an ATmega328P minimum system as the base for LED control and later firmware work.
+Electronic circuit design and PCB layout projects.
 
-`ATmega328P` `AVR` `Proteus`  
-[View repository](https://github.com/imamsyahputranasution11-ctrl/proteus-microcontroller-project)
+`KiCad` `Autodesk Fusion Electronics`
 
-### Industrial automation
-
-PLC programming, Factory I/O process simulation and Python-based industrial monitoring.
-
-`PLC` `CX-Programmer` `Factory I/O` `Python`  
-Repository: _coming soon_
-
-### PCB design
-
-Electronic circuit design and PCB layout.
-
-`KiCad` `Autodesk Fusion Electronics`  
-Repository: _coming soon_
-
-## GitHub activity
+## GitHub Activity
 
 <p align="center">
   <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="GitHub profile summary and contributions">
@@ -94,7 +93,7 @@ Repository: _coming soon_
   <img src="https://streak-stats.demolab.com/?user=imamsyahputranasution11-ctrl&background=0D1117&border=30363D&ring=22D3EE&fire=2F81F7&currStreakLabel=22D3EE&sideNums=F4F8FF&currStreakNum=F4F8FF&sideLabels=C9D9F2&dates=8B949E" width="70%" alt="GitHub contribution streak">
 </p>
 
-## Currently exploring
+## Currently Exploring
 
 - Edge computing and embedded Linux
 - Machine learning on edge devices
@@ -106,6 +105,3 @@ Repository: _coming soon_
 | Channel | Link |
 |:--|:--|
 | GitHub | [@imamsyahputranasution11-ctrl](https://github.com/imamsyahputranasution11-ctrl) |
-| LinkedIn | _Placeholder: add your profile URL_ |
-| Email | _Placeholder: add your address_ |
-| Portfolio | _Placeholder: add your website_ |
